@@ -1,0 +1,11 @@
+[project]
+name = "organization-cli-tool"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cyclopts>=4.7.0",
+    "great-tables>=0.21.0",
+    "polars>=1.38.1",
+]
